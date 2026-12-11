@@ -1,4 +1,4 @@
-FROM node:12-alpine
+FROM node:26-alpine
 LABEL Name=one-platform-video-library-service \
   Version=0.0.1 \
   maintainer="mdeshmuk@redhat.com"
